@@ -6,15 +6,6 @@ I’m a Software Engineer and Team Lead based in Sri Lanka, building full-stack 
 
 My professional work includes multi-tenant applications, authentication and permissions, SDKs, deployment automation and distributed backend architecture. I created reusable project templates adopted across all company teams and projects, directly mentored 10 engineers and provided wider technical guidance to 20+ engineers.
 
-## Selected public work
-
-- [Full-stack TODO assessment](https://github.com/prathibha97/hiring-fullstack-todo) — React and TypeScript frontend, Express API and MongoDB, with OpenAPI documentation, Docker Compose, automated tests and CI. An assessment project with its scope and limitations documented.
-
-## Learning projects
-
-- [Tiny Link](https://github.com/prathibha97/tiny-link) — a small Go/PostgreSQL URL-shortener project with handler and in-memory store tests. The README records its current persistence limitation.
-- [Breadit](https://github.com/prathibha97/breadit), [NASA Project](https://github.com/prathibha97/NASA-PROJECT), [Proshop V2](https://github.com/prathibha97/Proshop-V2), [Messenger Clone](https://github.com/prathibha97/Messanger-Clone) and [Lingo](https://github.com/prathibha97/Lingo) — course/tutorial-based projects used to practise full-stack development.
-
 ## What I work with
 
 - Languages: TypeScript, JavaScript, Go
@@ -30,6 +21,6 @@ Deepening my Go and distributed-systems knowledge through independent learning a
 
 - [Portfolio](https://prathibha-portfolio.vercel.app)
 - [LinkedIn](https://linkedin.com/in/prathibha-ratnayake)
-- Email: prsthibha@gmail.com
+- Email: [prathibha_ratnayake@icloud.com](mailto:prathibha_ratnayake@icloud.com)
 
 Based in Sri Lanka. Open to remote roles and relocation.
